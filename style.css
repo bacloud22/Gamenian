@@ -132,7 +132,16 @@ button#player2 {
     box-shadow: 0 .2em gray; 
     cursor: pointer;
 }
-button#player2:active , button#player1:active, button#deal:active{
+button#player1, button#player2 {
+	cursor: default;
+	opacity: .5;
+}
+button#player1.active, button#player2.active {
+	opacity: 1;
+	color: hsl(157, 67%, 11%);
+	background-color: white;
+}
+button#deal:active{
 	box-shadow: none;
 	
 	
